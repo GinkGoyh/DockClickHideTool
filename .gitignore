@@ -1,0 +1,13 @@
+.DS_Store
+.build/
+.swiftpm/
+dist/
+.env
+.dbg/
+.claude/
+debug-*.md
+*.app/
+*.dSYM/
+*.log
+*.xcuserstate
+xcuserdata/
